@@ -62,10 +62,10 @@ details p{margin:10px 0 0;color:var(--mut)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:0 0 14px}
 .facts div{background:var(--soft);border-radius:12px;padding:12px}.facts b{display:block;font-size:14px;color:var(--mut)}
 .breed{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(16px,3vw,28px);align-items:start}
-.bph{align-self:start;margin:0;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--soft);display:grid;place-items:center;position:sticky;top:84px}
+.bph{align-self:start;margin:0;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--soft);display:grid;place-items:center;position:relative}
 .bph>svg{width:64px;height:64px;fill:#c9cfe2}
 .bph img{width:100%;height:100%;object-fit:cover;display:block}
-.bph figcaption{position:absolute;right:6px;bottom:6px;font-size:11px;background:#000a;color:#fff;border-radius:6px;padding:1px 6px}
+.bph figcaption{position:absolute;right:6px;bottom:6px;max-width:calc(100% - 12px);font-size:11px;line-height:1.3;background:#000a;color:#fff;border-radius:6px;padding:1px 6px}
 .bph figcaption a{color:#fff}
 .bph{position:relative}
 @media(max-width:640px){.breed{grid-template-columns:minmax(0,1fr)}.bph{position:relative;top:0}}
