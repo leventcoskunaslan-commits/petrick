@@ -1,0 +1,142 @@
+[
+ {
+  "slug": "pomeranian",
+  "name": "Pomeranian",
+  "wiki": "Pomeranian_dog"
+ },
+ {
+  "slug": "toy-mini-poodle",
+  "name": "Toy / Mini Poodle",
+  "wiki": "Poodle"
+ },
+ {
+  "slug": "maltipoo",
+  "name": "Maltipoo",
+  "wiki": "Maltipoo"
+ },
+ {
+  "slug": "maltese-malta-terrier",
+  "name": "Maltese (Malta Terrier)",
+  "wiki": "Maltese_dog"
+ },
+ {
+  "slug": "yorkshire-terrier",
+  "name": "Yorkshire Terrier",
+  "wiki": "Yorkshire_Terrier"
+ },
+ {
+  "slug": "shih-tzu",
+  "name": "Shih Tzu",
+  "wiki": "Shih_Tzu"
+ },
+ {
+  "slug": "chihuahua",
+  "name": "Chihuahua",
+  "wiki": "Chihuahua_(dog)"
+ },
+ {
+  "slug": "french-bulldog",
+  "name": "French Bulldog",
+  "wiki": "French_Bulldog"
+ },
+ {
+  "slug": "golden-retriever",
+  "name": "Golden Retriever",
+  "wiki": "Golden_Retriever"
+ },
+ {
+  "slug": "labrador-retriever",
+  "name": "Labrador Retriever",
+  "wiki": "Labrador_Retriever"
+ },
+ {
+  "slug": "siberian-husky",
+  "name": "Siberian Husky",
+  "wiki": "Siberian_Husky"
+ },
+ {
+  "slug": "alman-kurdu",
+  "name": "Alman Kurdu",
+  "wiki": "German_Shepherd"
+ },
+ {
+  "slug": "beagle",
+  "name": "Beagle",
+  "wiki": "Beagle"
+ },
+ {
+  "slug": "jack-russell-terrier",
+  "name": "Jack Russell Terrier",
+  "wiki": "Jack_Russell_Terrier"
+ },
+ {
+  "slug": "cavalier-king-charles",
+  "name": "Cavalier King Charles",
+  "wiki": "Cavalier_King_Charles_Spaniel"
+ },
+ {
+  "slug": "cocker-spaniel",
+  "name": "Cocker Spaniel",
+  "wiki": "English_Cocker_Spaniel"
+ },
+ {
+  "slug": "kangal",
+  "name": "Kangal",
+  "wiki": "Kangal_Shepherd_Dog"
+ },
+ {
+  "slug": "tekir-sokak-kedisi-kisa-tuy",
+  "name": "Tekir / Sokak kedisi (kısa tüy)",
+  "wiki": "Tabby_cat"
+ },
+ {
+  "slug": "british-shorthair",
+  "name": "British Shorthair",
+  "wiki": "British_Shorthair"
+ },
+ {
+  "slug": "scottish-fold",
+  "name": "Scottish Fold",
+  "wiki": "Scottish_Fold"
+ },
+ {
+  "slug": "van-kedisi",
+  "name": "Van kedisi",
+  "wiki": "Van_cat"
+ },
+ {
+  "slug": "ankara-kedisi",
+  "name": "Ankara kedisi",
+  "wiki": "Turkish_Angora"
+ },
+ {
+  "slug": "i-ran-kedisi-persian",
+  "name": "İran kedisi (Persian)",
+  "wiki": "Persian_cat"
+ },
+ {
+  "slug": "exotic-shorthair",
+  "name": "Exotic Shorthair",
+  "wiki": "Exotic_Shorthair"
+ },
+ {
+  "slug": "maine-coon",
+  "name": "Maine Coon",
+  "wiki": "Maine_Coon"
+ },
+ {
+  "slug": "siyam",
+  "name": "Siyam",
+  "wiki": "Siamese_cat"
+ },
+ {
+  "slug": "sfenks-tuysuz",
+  "name": "Sfenks (tüysüz)",
+  "wiki": "Sphynx_cat"
+ },
+ {
+  "slug": "bengal",
+  "name": "Bengal",
+  "wiki": "Bengal_cat"
+ }
+]

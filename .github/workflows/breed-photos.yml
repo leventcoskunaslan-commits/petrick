@@ -1,0 +1,26 @@
+name: Cins fotograflarini indir
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/breeds.json
+      - tools/fetch_breed_photos.py
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python tools/fetch_breed_photos.py
+      - name: Fotograflari kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/cins
+          git diff --cached --quiet || git commit -m "Cins fotograflari (Wikimedia Commons)"
+          git push
