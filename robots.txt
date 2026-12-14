@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://petrick.com.tr/sitemap.xml
