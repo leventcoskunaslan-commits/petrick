@@ -19,6 +19,13 @@ img{max-width:100%}
 a:focus-visible,.btn:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.slides{position:absolute;inset:0}
+.slides .sl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;opacity:0;transition:opacity 1.2s ease}
+.slides .sl.on{opacity:1}
+.dots{position:absolute;right:16px;top:14px;display:flex;gap:6px;z-index:2}
+.dots button{width:10px;height:10px;padding:0;border-radius:99px;background:#ffffff80;border:0;cursor:pointer}
+.dots button.on{background:#fff;width:22px}
+@media(prefers-reduced-motion:reduce){.slides .sl{transition:none}}
 .hero .sh{position:absolute;inset:0;background:linear-gradient(0deg,#0d1433f2 0%,#0d1433a6 45%,#0d143322 80%,#0d143300)}
 .hero .wrap{position:relative;min-height:clamp(420px,52vw,580px);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(28px,5vw,56px)}
 .hero h1{font-size:clamp(32px,4.8vw,52px);max-width:16ch}
@@ -78,5 +85,5 @@ footer{background:var(--navy2);color:#d7dcf0;padding:36px 0;font-size:15px}
 footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:#fff}
 .app{position:fixed;inset:0;width:100%;height:100%;border:0}
-@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}.nav{order:3;width:100%;margin:0 0 6px}.nav a{padding:8px 10px}.hero .wrap{min-height:0;padding-top:56vw}.hero img{height:56vw;bottom:auto}.hero .sh{background:linear-gradient(0deg,var(--navy) 0%,var(--navy) calc(100% - 56vw),#0d143366 calc(100% - 56vw + 40px),#0d143300 100%)}}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}.nav{order:3;width:100%;margin:0 0 6px}.nav a{padding:8px 10px}.hero .wrap{min-height:0;padding-top:56vw}.slides{height:56vw;bottom:auto}.hero .sh{background:linear-gradient(0deg,var(--navy) 0%,var(--navy) calc(100% - 56vw),#0d143366 calc(100% - 56vw + 40px),#0d143300 100%)}}
 @media(prefers-reduced-motion:no-preference){.card{transition:box-shadow .2s}.card:hover{box-shadow:0 8px 24px #1b23401a}}
